@@ -32,3 +32,10 @@ A RESTful API built with Spring Boot for managing tasks.
 2. Create MySQL database: `CREATE DATABASE taskdb;`
 3. Update `application.properties` with your MySQL credentials
 4. Run the application
+## Authentication
+This API uses JWT authentication.
+
+1. Login → POST /auth/login
+2. Copy the token from response
+3. Add to every request header:
+   Authorization: Bearer <your-token>
